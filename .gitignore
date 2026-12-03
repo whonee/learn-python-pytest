@@ -1,0 +1,234 @@
+# ============================================
+# 操作系统与通用文件
+# ============================================
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# Windows
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+
+# Linux
+*~
+.directory
+.Trash-*
+
+# 日志与临时文件
+*.log
+logs/
+tmp/
+temp/
+*.swp
+*.swo
+*~
+
+# ============================================
+# 编辑器与 IDE
+# ============================================
+# VS Code
+.vscode/
+!.vscode/extensions.json
+*.code-workspace
+
+# JetBrains (IntelliJ, WebStorm, PyCharm 等)
+.idea/
+*.iml
+*.iws
+*.ipr
+out/
+
+# Sublime Text
+*.sublime-project
+*.sublime-workspace
+
+# Vim
+*.swp
+*.swo
+
+# ============================================
+# Node.js / 前端 (npm, yarn, pnpm, Vite, Next.js 等)
+# ============================================
+# 依赖目录
+node_modules/
+jspm_packages/
+web_modules/
+
+# 构建输出
+dist/
+build/
+out/
+.next/
+.nuxt/
+.vuepress/dist
+.svelte-kit/
+.vercel/
+.netlify/
+
+# 缓存
+.cache/
+.parcel-cache/
+.npm/
+.eslintcache
+.stylelintcache
+*.tsbuildinfo
+
+# 环境变量 (敏感!)
+.env
+.env.local
+.env.*.local
+.env.development.local
+.env.test.local
+.env.production.local
+
+# 日志与调试
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+.pnpm-debug.log*
+pids
+*.pid
+*.seed
+*.pid.lock
+
+# 测试覆盖率
+coverage/
+.nyc_output/
+*.lcov
+
+# 其他
+*.tgz
+.yarn-integrity
+.pnp.*
+
+# ============================================
+# Python
+# ============================================
+# 字节码与缓存
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+
+# 虚拟环境
+.venv/
+venv/
+env/
+ENV/
+env.bak/
+venv.bak/
+
+# 打包与分发
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+sdist/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+MANIFEST
+
+# 测试与覆盖率
+.pytest_cache/
+.coverage
+.coverage.*
+htmlcov/
+.tox/
+.nox/
+
+# 框架相关 (Django/Flask)
+local_settings.py
+db.sqlite3
+db.sqlite3-journal
+instance/
+
+# Jupyter Notebook
+.ipynb_checkpoints/
+
+# 类型检查与工具
+.mypy_cache/
+.dmypy.json
+dmypy.json
+.pyre/
+.pytype/
+
+# ============================================
+# Java
+# ============================================
+# 编译产物
+*.class
+target/
+build/
+out/
+
+# 包文件
+*.jar
+*.war
+*.nar
+*.ear
+*.zip
+*.tar.gz
+*.rar
+
+# Maven / Gradle
+.gradle/
+!gradle-wrapper.jar
+!maven-wrapper.jar
+.mvn/wrapper/maven-wrapper.properties
+
+# 虚拟机崩溃日志
+hs_err_pid*
+replay_pid*
+
+# ============================================
+# Go (如适用)
+# ============================================
+# 二进制文件
+*.exe
+*.exe~
+*.dll
+*.so
+*.dylib
+
+# 测试与覆盖率
+*.test
+*.out
+coverage
+coverage.*
+
+# Go 工作区
+go.work
+go.work.sum
+
+# ============================================
+# 敏感信息与安全 (务必忽略!)
+# ============================================
+*.pem
+*.key
+*.p12
+*.pfx
+secrets/
+*.secret
+config.local.*
+application-*.properties
+application-*.yml
+application-*.yaml
+
+# 数据库文件
+*.db
+*.sqlite
+*.sqlite3
+
+# ============================================
+# 自定义规则 (根据项目补充)
+# ============================================
+# 例如：上传目录、生成的文件等
+# uploads/
+# generated/
