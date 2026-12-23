@@ -10,8 +10,17 @@ def fixture_in_conftest_in_work_dir():
     )
 
 
-@pytest.fixture(autouse=True)
-def timmer():
-    start = time.time()
+# @pytest.fixture(autouse=True)
+# def timmer_for_function():
+#     start = time.time()
+#     yield
+#     print(f"\ntime: {time.time() - start}")
+
+
+@pytest.hookimpl(hookwrapper=True)
+def pytest_runtest_protocol(item, nextitem):
+    start = time.perf_counter()
+    print(f"\n▶ 开始: {item.nodeid}")
     yield
-    print(f"\ntime: {time.time() - start}")
+    elapsed = time.perf_counter() - start
+    print(f"\n■ 结束: {item.nodeid}  耗时: {elapsed:.3f}s")
