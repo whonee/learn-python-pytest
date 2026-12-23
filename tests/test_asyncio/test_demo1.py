@@ -1,6 +1,4 @@
 import asyncio
-import contextlib
-import time
 
 import pytest
 import pytest_asyncio
